@@ -54,7 +54,10 @@ VI-Patch is a set of patches for Grand Theft Auto VI. Use them with [PS Patch Sy
 
 - **Third person FOV**: a wider or closer third-person view, set in `/data/vi-patch/fov.txt` and can be changed while you play.
 
-- **No clothing**: hold **D-pad Down** and press **R3** to take the clothes off. Do it again to put them back on. Works on Jason and Lucia.
+- **No clothing (Extended v3.0)**:
+  - Hold **D-pad Down** and press **R3** to toggle clothes off / back on for **both Jason and Lucia simultaneously** (independent per-ped snapshots + generalized re-dress guard; preserves Mandy / Vicky on the active player).
+  - Hold **D-pad Up** and press **R3** to toggle clothes off / back on for **nearby NPCs** (up to 24 NPCs, 2-pass proximity scan; experimental — single-mesh/uniform NPCs may lose their face while stripped and restore it when toggled back off).
+  - Standalone payload & source: [`nocloth-ext/`](nocloth-ext/README.md) (`nocloth-ext.elf` / `PPSA38500_nocloth_ext.xml`).
 
 - **Freecam**: press **R3** + **D-pad Left** to fly the camera freely, and again to go back. **Left stick** moves, **right stick** looks, **R1** / **L1** go up / down, hold **R2** to go faster or **L2** to go slower, **D-pad Up** / **Down** double or halve the speed (with the payload it is kept in `/data/vi-patch/freecam.txt`). The game keeps running and the character stays where it is. Made by [SoftCastleCode](https://github.com/SoftCastleCode).
 
