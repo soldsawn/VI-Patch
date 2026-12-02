@@ -95,7 +95,7 @@ FN_CAVE_STRIP_ALL = 0x8f6a39e;
 RET_HOOK_FRAME    = 0x6c7c200;
 RET_REDRESS_SKIP  = 0x5c3900b;
 RET_REDRESS_ORIG  = 0x5c38f64;
-NPC_STATE         = 0xe7c7f00;
+NPC_STATE         = 0xe7c7400;
 SECTIONS {
 """)
         for sec, addr, _, _ in CAVES:
